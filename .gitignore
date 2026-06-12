@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pkl
+.env
+.vscode/
+.idea/
+*.egg-info/
+dist/
+build/
+.DS_Store
+env/
+venv/
+/.venv
