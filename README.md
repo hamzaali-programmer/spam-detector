@@ -34,3 +34,17 @@ git push -u origin main
 
 If you prefer, I can prepare the local git commit here and give the exact push commands. I cannot push to your GitHub account without your credentials.
 
+Container (Docker) and CI
+
+- A `Dockerfile` is added to containerize the Streamlit app. Build locally:
+
+```bash
+docker build -t hamzaali-programmer/spam-detector:latest .
+docker run -p 8501:8501 hamzaali-programmer/spam-detector:latest
+```
+
+- A GitHub Actions workflow `.github/workflows/docker-publish.yml` builds and pushes the image to GitHub Container Registry (`ghcr.io`) on every push to `main`.
+
+After the workflow runs you will find images at `ghcr.io/hamzaali-programmer/spam-detector` (set the package visibility to public if you want anonymous pulls).
+
+
